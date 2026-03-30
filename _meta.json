@@ -1,0 +1,21 @@
+{
+  "slug": "audio-transcription",
+  "version": "1.0.0",
+  "name": "Audio Transcription",
+  "envVars": {
+    "EVOLINK_API_KEY": {
+      "required": true,
+      "description": "Your Evolink API Key"
+    },
+    "EVOLINK_MODEL": {
+      "required": false,
+      "description": "The model to use (default: claude-opus-4-6)"
+    }
+  },
+  "binaries": [
+    "curl"
+  ],
+  "networkAccess": [
+    "api.evolink.ai"
+  ]
+}
